@@ -45,4 +45,5 @@ python setup.py install
 # Build your first examples
 In this chapter we will provide some jupyter notebooks, that you can follow along in order to get used to `gustaf`, for more in-depth topics please check out our documentation
 
-1. Splines 
+## Splines
+Using its dependency `splinepy`, gustaf can interpret, modify and export (rational) Bezier-Splines, BSplines and NURBS. Check out the [Jupyter Notebook on Splines](files/GettingStartedWithSplines.ipynb "GettingStartedWithSplines.ipynb")
